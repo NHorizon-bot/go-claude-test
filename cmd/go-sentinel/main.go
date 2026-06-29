@@ -65,9 +65,9 @@ func main() {
 	srv := &http.Server{
 		Addr:         cfg.Server.Addr,
 		Handler:      router,
-		ReadTimeout:  10 * time.Second,
-		WriteTimeout: 10 * time.Second,
-		IdleTimeout:  60 * time.Second,
+		ReadTimeout:  100 * time.Second,
+		WriteTimeout: 100 * time.Second,
+		IdleTimeout:  600 * time.Second,
 	}
 
 	// ──────────────────────────────────────────────
